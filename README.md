@@ -1,37 +1,32 @@
 # Aymeric Suteau
 
-**Senior Frontend Engineer** · Vue.js & React · Nantes, France, remote-first
+**Senior Software Engineer (Frontend-focused)** · TypeScript · React · Vue.js
+Nantes, France · remote-first · available from January 2027
 
-I build product interfaces that solve business problems, and I judge them by their impact: time saved for users and teams, adoption, perceived performance. Frontend since 2018, in software since 2009, mostly on B2B SaaS and e-commerce products.
+Almost nine years building web products, the last five on B2B SaaS and e-commerce, plus earlier full-stack years (Python/Flask). Product-minded: I start from the user problem, go down to the API when the product needs it, ship with tests, and build AI tooling that makes teams faster and more reliable.
 
-I also build AI tooling that makes a team's work faster and more reliable, from a functional-test generator adopted by a whole frontend team to audit and auto-fix skills that secured a 148-file storefront migration.
+## Featured project: [Sillon](https://github.com/asuteau/sillon)
 
-## Featured: Sillon
+A vinyl-collection app built on Discogs, designed and built solo end to end around real collector journeys: [try it live](https://sillon-gamma.vercel.app/).
 
-[Sillon](https://github.com/asuteau/sillon) is a cover-first Discogs collection app, designed and built solo end to end, from brand identity and design system to production.
+- Flip through sleeves to pick what to play, each disc in its own vinyl colour
+- Scan a whole stack of barcodes in one go (BarcodeDetector API, WebAssembly fallback)
+- Collection statistics, wantlist, marketplace prices
+- Installable, offline-capable PWA
+- 600+ automated tests, written test-first (TDD)
 
-- Animated sleeve-and-disc browsing, each record in its own vinyl colour
-- Batch barcode scanning with the native BarcodeDetector API and a WebAssembly fallback
-- Collection analytics, wantlist and marketplace prices, HD artwork from Deezer
-- Installable PWA that works offline
-- 600+ tests, written test-first where possible
-
-TypeScript · React · TanStack Start, Router & Query · Tailwind CSS v4 · shadcn/ui · Zod · Vitest
-
-[Live app](https://sillon-gamma.vercel.app/) · [Repository](https://github.com/asuteau/sillon)
+TypeScript · React · TanStack Start · Tailwind CSS v4 · shadcn/ui · Zod · Vitest
 
 ## Recent work
 
-- **Daxium**, no-code B2B SaaS: Vue 3 frontend, an AI-powered functional-test generator, and an agentic ticket-to-PR workflow
-- **Yamazing**, e-commerce: led the Framer to Shopify Hydrogen storefront migration, in React and Remix
-- **Hubtobee by deskbird**, workplace SaaS: frontend lead, mobile-first redesign and the product's first design system
+- **Daxium** (no-code B2B SaaS, Vue 3): designed an AI agent skill that generates functional tests, adopted by the whole frontend team, and an agentic workflow from Jira ticket to pull request.
+- **Yamazing** (e-commerce, Shopify Hydrogen): migrated a storefront from Framer designs in one 148-file PR, with two reusable AI agent skills to audit and fix components.
+- **Hubtobee by deskbird** (B2B SaaS): frontend lead on the mobile-first overhaul and the product's first design system.
 
 ## Toolbox
 
-**Frontend:** TypeScript, Vue.js, React, Remix, TanStack, Shopify Hydrogen, Pinia, Tailwind CSS, shadcn/ui, Radix UI, Vuetify, Storybook
-**Quality:** Vitest, Cypress, Playwright, TDD, Lighthouse, Sentry
-**AI tooling:** Claude Code, agent skills, agentic workflows
-
-## Elsewhere
+- **Frontend:** TypeScript, React, Vue.js, Remix, Shopify Hydrogen, Pinia, Tailwind CSS, Storybook
+- **Quality:** Vitest, Cypress, TDD, Lighthouse, Sentry
+- **AI tooling:** Claude Code, agent skills, agentic workflows
 
 [LinkedIn](https://www.linkedin.com/in/aymeric-suteau/)
